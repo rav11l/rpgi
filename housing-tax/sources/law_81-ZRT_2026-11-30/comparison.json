@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-30",
+  "law": "81-ЗРТ",
+  "adopted": "2026-11-19",
+  "effective": "2027-01-01",
+  "source": "https://rais.tatarstan.ru/file/laws/laws/laws_622801.pdf",
+  "sha256": "675366b38f5771ce2729821cca09fcca54487436fe49c9c09c219e7096f3398d",
+  "method": "Visual reading of both pages of signed scanned PDF; compared with original bill 15184 and official comparison table 15192.",
+  "result": "Articles 1–2 substantively unchanged from submitted Bill 229-7",
+  "calculation_changes": false,
+  "checks": [
+    "cadastral residential base",
+    "personal funds 0.3% up to RUB300m",
+    "50% payment excludes Article2 parts3.1 and3.2",
+    "specialised housing organisations and linked cooperatives exemption",
+    "Article5(13) cross-reference: relief ends 2028-01-01",
+    "general exemption repealed 2027-01-01",
+    "no additional six-month or instalment exemption"
+  ]
+}
