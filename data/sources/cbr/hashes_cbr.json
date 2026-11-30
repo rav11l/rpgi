@@ -11,13 +11,13 @@
   },
   "лист": "«в рублях» для объёмов и количеств, «ставка в рублях» для 02_13 и 02_17",
   "sha256": {
-    "02_10_Quantity_mortgage.xlsx": "da48fdbe257d94a646186f685fda2c79f1f62116e6d3e0d5dfb081e6197be627",
-    "02_11_New_loans_mortgage.xlsx": "925a90147225d4bc71ca65a25828d74c9bb72fd2e2dd2f189955e826ed8a022d",
-    "02_13_Rates_mortgage.xlsx": "72a624fb19b7f85643caab5a762a39aaf19e863a94fd92ed41554a6818939c57",
-    "02_15_Quantity_scpa_mortgage.xlsx": "9d5e65a43629652e84c4f4390e1510969a42abc08dc489a2298dd6ff68b6c251",
-    "02_16_New_loans_scpa_mortgage.xlsx": "8c58c0d6be840b294ac0dfba00756debb0cbe12ead42d5f4f4fe3fdfc18f97b2",
-    "02_17_Rates_scpa_mortgage.xlsx": "03b6c64712e402857da14916dc95ef906ec2bf8abb7421e11a54f11e83c2c34c"
+    "02_10_Quantity_mortgage.xlsx": "44d980036a65600b0654890a6554c6225175006484bfa7a6243edc7cc95cce5c",
+    "02_11_New_loans_mortgage.xlsx": "f4e07efa259c543aa9f8e73c81f41391c0caac8844d5963c7c14209bc52d6543",
+    "02_13_Rates_mortgage.xlsx": "f1942f26f5df47235804d6e046d0fb7b77f6ba495219726166e4b54bea30436e",
+    "02_15_Quantity_scpa_mortgage.xlsx": "c1341137eb02d8c9440caedc28f569a7dc45ac5fb44c7d2c33dcfa6361343bfc",
+    "02_16_New_loans_scpa_mortgage.xlsx": "835e1dca4b74664d6ae400e36918b10e030630edcdc5b0aaf5a0915148e35931",
+    "02_17_Rates_scpa_mortgage.xlsx": "39c8ba9bd90923baf19942121e0d479211404b68a07adc088b196f75c339ebdd"
   },
   "релиз": "Фактическое покрытие сохранённых книг: январь 2019 — сентябрь 2026. Метка охвата исправлена 10.11.2026; байты книг не менялись. Отдельный срез WP-01 по август хранится в ZIP статьи.",
-  "обновлено": "2026-11-02"
+  "обновлено": "2026-11-30"
 }
