@@ -69,6 +69,7 @@ jobs:
           python code/cbr_ddu_share.py
           python code/cbr_rates.py
           python code/rpgi.py
+          python code/rpgi_periods.py  # кварталы и сопоставимые 9 месяцев
 
       - name: Проверки
         id: checks
